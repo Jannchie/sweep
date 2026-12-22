@@ -3,6 +3,9 @@
   <h1 align="center">Sweep</h1>
   <p align="center">
     <a href="https://github.com/Jannchie/sweep/actions/workflows/ci.yml"><img src="https://github.com/Jannchie/sweep/actions/workflows/ci.yml/badge.svg" alt="CI"></a>
+    <a href="https://harl.jannchie.com/u/jannchie?project=sweep"><img src="https://harl.jannchie.com/badge/jannchie/tokens.svg?project=sweep&amp;range=all" alt="Harness Tokens"></a>
+    <a href="https://harl.jannchie.com/u/jannchie?project=sweep"><img src="https://harl.jannchie.com/badge/jannchie/cost.svg?project=sweep&amp;range=all" alt="Harness Cost"></a>
+    <a href="https://harl.jannchie.com/u/jannchie?project=sweep"><img src="https://harl.jannchie.com/badge/jannchie/hours.svg?project=sweep&amp;range=all" alt="Harness Time"></a>
   </p>
   <p align="center"><a href="README.md">中文</a> · English · <a href="README.ja.md">日本語</a></p>
   <img src="docs/screenshot.en.png" alt="Sweep analysis page">
