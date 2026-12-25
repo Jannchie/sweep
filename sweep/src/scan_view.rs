@@ -29,7 +29,7 @@ pub fn show(ui: &mut Ui, scan: &Scan, volumes: &[Volume]) -> Vec<Action> {
         .find(|v| v.root.eq_ignore_ascii_case(&scan.target));
     let incremental = pr.incremental.load(Ordering::Relaxed);
     let (frac, mft) = if incremental {
-        ((total > 0).then(|| done as f32 / total as f32), false)
+        ((total > 0).then_some(done as f32 / total as f32), false)
     } else if total > 0 {
         (Some(done as f32 / total as f32), true)
     } else {
