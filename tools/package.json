@@ -6,6 +6,6 @@
     "icons": "node gen-icons.mjs"
   },
   "devDependencies": {
-    "@jannchie/icons": "^0.10.0"
+    "@jannchie/icons": "^0.22.0"
   }
 }
